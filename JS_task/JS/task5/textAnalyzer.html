@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Text Analyzer </title>
+        <script src="analysis.js" defer></script>
+        <style>
+            .container{
+                text-align: center;
+                margin-top: 30px;
+            }
+            textarea{
+                display: block; 
+                background-color: rgb(187, 231, 246); 
+                border: 2px solid rgb(11, 69, 82); 
+                text-align: center;
+                margin: 0 300px;
+                width: 70%;
+
+            }
+            button{
+                color: rgb(13, 217, 244);
+                background-color: rgb(29, 102, 204);
+                border: 2px solid rgb(39, 17, 135);
+                padding: 7px 15px;
+                font-weight: bold;
+            }
+            button:hover{
+                background-color: rgb(186, 213, 254);
+                color: white;
+                
+            }
+            #result{
+                text-align: center;
+                margin-top: 50px;
+                padding: 10px 20px;
+                background-color: rgb(26, 113, 130);
+                color:rgb(135, 167, 222);
+                margin: 0 350px;
+                border:1px solid rgb(23, 87, 110)
+            }
+            textarea, button {
+                display: block;
+                margin: 1% auto;     
+            }
+
+        
+
+        </style>
+
+    <body style="background-color:rgb(245, 245, 245);">
+        <textarea id="area" rows="15" cols="70"></textarea>
+        <div class="container">
+            <button type="button" id="button" > Analyze text</button>
+            <button type="button" id="reset"> Reset </button>
+        </div>
+        <div id="result">
+
+        </div>
+        
+
+    </body>
+</html>
