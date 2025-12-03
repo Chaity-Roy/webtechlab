@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dynamic Style Control Panel</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 2rem;
+      }
+      #controls {
+        display: flex;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+        margin-bottom: 1rem;
+      }
+      button {
+        padding: 0.5rem 0.9rem;
+        border: 1px solid #ccc;
+        background: #fff;
+        cursor: pointer;
+        border-radius: 6px;
+      }
+      button:hover {
+        background: #f3f3f3;
+      }
+      #text-block {
+        padding: 1rem;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        background: #ffffff;
+        color: #222;
+        font-size: 16px;
+        text-align: left;
+        transition: all 150ms ease;
+        max-width: 60ch;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Dynamic Style Control Panel</h1>
+
+    <div id="controls">
+      <button onclick="changeBackgroundColor()">Change Background Color</button>
+      <button onclick="increaseFontSize()">Increase Font Size</button>
+      <button onclick="centerText()">Center Text</button>
+      <button onclick="resetStyle()">Reset Style</button>
+    </div>
+
+    <p id="text-block">
+      This is a sample paragraph. Use the buttons above to change its background
+      color, increase the font size step by step, and center the text. Click
+      Reset to return to the default styles.
+    </p>
+
+    <script>
+      const text = document.getElementById("text-block");
+
+      const colors = [
+        "#ffffff",
+        "#fff7cc",
+        "#d6f5ff",
+        "#e9ffe6",
+        "#fde8ff",
+        "#f2f2f2",
+      ];
+      let colorIndex = 0;
+
+      function changeBackgroundColor() {
+        colorIndex = (colorIndex + 1) % colors.length;
+        text.style.backgroundColor = colors[colorIndex];
+      }
+
+      function increaseFontSize() {
+        const current = parseFloat(getComputedStyle(text).fontSize);
+        const next = current + 2;
+        text.style.fontSize = (next <= 40 ? next : 40) + "px";
+      }
+
+      function centerText() {
+        text.style.textAlign = "center";
+      }
+
+      function resetStyle() {
+        text.style.backgroundColor = "";
+        text.style.fontSize = "";
+        text.style.textAlign = "";
+        colorIndex = 0;
+      }
+    </script>
+  </body>
+</html>

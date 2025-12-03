@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Smart Registration Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 2rem;
+      }
+      label {
+        display: block;
+        margin-top: 1rem;
+      }
+      input,
+      select {
+        padding: 0.5rem;
+        margin-top: 0.3rem;
+        width: 250px;
+      }
+      .hidden {
+        display: none;
+      }
+      .form-box {
+        border: 1px solid #ccc;
+        padding: 1.5rem;
+        border-radius: 8px;
+        max-width: 400px;
+        background: #f9f9f9;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Smart Registration Form</h1>
+    <div class="form-box">
+      <label for="userType">Select User Type:</label>
+      <select id="userType" onchange="toggleFields()">
+        <option value="">-- Choose --</option>
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+      </select>
+
+      <div id="rollNumberField" class="hidden">
+        <label for="rollNumber">Roll Number:</label>
+        <input type="text" id="rollNumber" placeholder="Enter Roll Number" />
+      </div>
+
+      <div id="departmentField" class="hidden">
+        <label for="department">Department:</label>
+        <input type="text" id="department" placeholder="Enter Department" />
+      </div>
+    </div>
+
+    <script>
+      function toggleFields() {
+        const userType = document.getElementById("userType").value;
+        const rollField = document.getElementById("rollNumberField");
+        const deptField = document.getElementById("departmentField");
+
+        if (userType === "student") {
+          rollField.style.display = "block";
+          deptField.style.display = "none";
+        } else if (userType === "teacher") {
+          deptField.style.display = "block";
+          rollField.style.display = "none";
+        } else {
+          rollField.style.display = "none";
+          deptField.style.display = "none";
+        }
+      }
+    </script>
+  </body>
+</html>
