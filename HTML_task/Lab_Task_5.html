@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Your Name" />
+    <meta
+      name="description"
+      content="DailyFlash - Breaking news and trending stories from around the world."
+    />
+    <title>DailyFlash | Home</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f9f9f9;
+      }
+      header {
+        background: #333;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+      }
+      header h1 {
+        margin: 0;
+      }
+      header p {
+        margin: 5px 0 0;
+        font-style: italic;
+      }
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        background: #444;
+      }
+      nav ul li {
+        margin: 0 15px;
+      }
+      nav ul li a {
+        color: #fff;
+        text-decoration: none;
+      }
+      nav ul li a.active {
+        font-weight: bold;
+        text-decoration: underline;
+      }
+      main {
+        display: flex;
+        padding: 20px;
+      }
+      section {
+        flex: 3;
+        margin-right: 20px;
+      }
+      article {
+        background: #fff;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+      article img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 5px;
+      }
+      aside {
+        flex: 1;
+        background: #fff;
+        padding: 15px;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+      footer {
+        background: #333;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+      }
+      footer a {
+        color: #fff;
+        margin: 0 10px;
+        text-decoration: none;
+      }
+      .ad-box {
+        background: #eee;
+        padding: 10px;
+        text-align: center;
+        margin-top: 15px;
+        border: 1px solid #ccc;
+      }
+      .back-top {
+        display: block;
+        margin-top: 20px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body id="top">
+    <header>
+      <h1>DailyFlash</h1>
+      <p>Your Source for Instant News</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="world.html">World</a></li>
+        <li><a href="sports.html">Sports</a></li>
+        <li><a href="#">Tech</a></li>
+        <li><a href="#">Lifestyle</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section>
+        <article>
+          <h2>World Leaders Meet for Climate Summit</h2>
+          <time datetime="2025-12-01">Dec 1, 2025</time>
+          <img src="images/climate.jpg" alt="Climate Summit" />
+          <p>
+            Global leaders gathered to discuss urgent climate challenges,
+            pledging new commitments to reduce emissions and invest in renewable
+            energy. The summit highlighted both progress and obstacles in
+            achieving sustainability goals.
+          </p>
+          <a href="#">Read More</a>
+        </article>
+        <hr />
+        <article>
+          <h2>National Team Wins Championship</h2>
+          <time datetime="2025-11-28">Nov 28, 2025</time>
+          <img src="images/championship.jpg" alt="Team celebrating victory" />
+          <p>
+            The national team secured a thrilling victory in the championship
+            finals, sparking celebrations across the country. Fans praised the
+            team’s resilience and skill throughout the tournament.
+          </p>
+          <a href="#">Read More</a>
+        </article>
+        <hr />
+        <article>
+          <h2>New Smartphone Sets Record Sales</h2>
+          <time datetime="2025-11-25">Nov 25, 2025</time>
+          <img src="images/smartphone.jpg" alt="Smartphone product image" />
+          <p>
+            The latest smartphone release shattered sales records within days of
+            launch. Analysts attribute success to innovative features, sleek
+            design, and aggressive marketing campaigns.
+          </p>
+          <a href="#">Read More</a>
+        </article>
+      </section>
+
+      <aside>
+        <h3>Top Headlines</h3>
+        <ul>
+          <li><a href="#">Stock Market Hits New High</a></li>
+          <li><a href="#">Breakthrough in Cancer Research</a></li>
+          <li><a href="#">Major City Hosts Tech Expo</a></li>
+          <li><a href="#">New Space Mission Announced</a></li>
+          <li><a href="#">Celebrity Launches Charity Foundation</a></li>
+        </ul>
+        <h4>Trending</h4>
+        <ul>
+          <li><a href="#">AI Revolution in Healthcare</a></li>
+          <li><a href="#">Historic Peace Agreement Signed</a></li>
+        </ul>
+        <div class="ad-box">Advertisement Space</div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>© 2025 DailyFlash | All Rights Reserved.</p>
+      <p>
+        <a href="#">Facebook</a> | <a href="#">X</a> |
+        <a href="#">Instagram</a> |
+        <a href="#">LinkedIn</a>
+      </p>
+      <a href="#top" class="back-top">Back to Top</a>
+    </footer>
+  </body>
+</html>
